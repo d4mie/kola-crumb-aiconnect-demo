@@ -1,0 +1,13 @@
+:root {
+  --aic-font: 'Outfit', sans-serif;
+  --aic-ink: #24160f;
+  --aic-muted: #6b5748;
+  --aic-surface: #fffaf3;
+  --aic-ground: #f4ebdd;
+  --aic-border: #e4d3be;
+  --aic-accent: #9b2f2f;
+  --aic-accent-ink: #fffaf3;
+  --aic-focus: #9b2f2f;
+  --aic-field-edge: #cdb59c;
+  --aic-radius: 20px;
+}
